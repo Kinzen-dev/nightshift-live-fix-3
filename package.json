@@ -1,5 +1,8 @@
 {
   "name": "nightshift-live-fix-3",
   "type": "module",
-  "private": false
+  "private": false,
+  "scripts": {
+    "test": "node --test src/*.test.ts"
+  }
 }
